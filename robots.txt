@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antek2027.github.io/maeday/sitemap.xml
